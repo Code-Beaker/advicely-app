@@ -1,16 +1,49 @@
-# React + Vite
+# Random Advice Generator using React, TailwindCSS and Advice Slip API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+- [Random Advice Generator using React, TailwindCSS and Advice Slip API](#random-advice-generator-using-react-tailwindcss-and-advice-slip-api)
+  - [Built with](#built-with)
+  - [Preview](#preview)
+  - [Process](#process)
+  - [What I learned](#what-i-learned)
+  - [Links](#links)
 
-Currently, two official plugins are available:
+## Built with
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React JS
+- TailwindCSS
+- [Advice Slip API](https://api.adviceslip.com/#endpoint-random)
 
-## React Compiler
+## Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Desktop Preview](preview.png)
 
-## Expanding the ESLint configuration
+This is the desktop preview of the application
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Process
+
+This was a relatively easy challenge. You create the component fetch the API and inject them into elements on the page. I have also added some slight animations to the button. This is my 3rd project using API calls and I'm getting more familiar with handling data and displaying them on the app, along with handling possible errors.
+
+You click the button, it loads an advice and the advice number. The site is responsive for mobile screens as well.
+
+## What I learned
+
+I learned that using
+
+```js
+try {
+    ...
+} catch {
+    ...
+} finally {
+    ...
+}
+```
+
+helps in case API call fails. It is an effective way to handle this situation.
+
+## Links
+
+Check the source code or live preview of the site.
+
+- GitHub:
+- Deploy:
