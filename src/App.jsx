@@ -2,7 +2,9 @@ import React, { useEffect, useState } from "react";
 import Card from "./components/Card";
 
 const App = () => {
-  const [darkMode, setDarkMode] = useState(true);
+  const [darkMode, setDarkMode] = useState(() => {
+    return localStorage.getItem("theme") === "dark";
+  });
 
   useEffect(() => {
     if (darkMode) {
@@ -10,6 +12,8 @@ const App = () => {
     } else {
       document.documentElement.classList.remove("dark");
     }
+
+    localStorage.setItem("theme", darkMode ? "dark" : "light");
   }, [darkMode]);
 
   return (
