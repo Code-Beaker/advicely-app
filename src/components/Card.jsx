@@ -32,12 +32,12 @@ const Card = () => {
   }, []);
 
   return (
-    <div className="bg-slate-800 w-80 md:w-120 p-3 md:p-8 rounded-2xl text-center">
-      <p className="text-md tracking-widest md:text-lg text-green-400 mb-4">
+    <div className="bg-white dark:bg-slate-800 w-80 md:w-120 p-4 md:p-8 rounded-2xl text-center transition">
+      <p className="text-md tracking-widest md:text-lg dark:text-green-400 text-green-600 mb-4 transition">
         Advice{" "}
         {loading ? "loading" : <span className="font-bold">#{adviceId}</span>}
       </p>
-      <h1 className="text-xl md:text-3xl text-white font-display font-bold">
+      <h1 className="text-xl md:text-3xl text-black dark:text-white font-display font-bold transition">
         {loading ? "loading..." : <span>"{advice}"</span>}
       </h1>
       <div className="flex justify-center p-4">
@@ -49,7 +49,7 @@ const Card = () => {
       <div className="flex justify-center pt-4">
         <button
           onClick={getAdvice}
-          className="text-md md:text-lg bg-green-500 text-slate-800 p-3 flex items-center justify-between rounded-xl gap-3 transition font-bold cursor-pointer hover:bg-slate-300 active:scale-95 active:bg-green-600 active:text-slate-900"
+          className="text-md md:text-lg bg-green-500 text-slate-800 p-3 flex items-center justify-between rounded-xl gap-3 transition font-bold cursor-pointer hover:bg-slate-300 active:scale-95 active:bg-green-600 active:text-slate-900 outline-offset-2 focus:outline-dashed"
         >
           Generate
           <img

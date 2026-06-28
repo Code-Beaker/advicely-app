@@ -4,3 +4,5 @@
   --font-display: "Bricolage Grotesque", sans-serif;
   --font-sans: "Inter", "Roboto Flex", sans-serif;
 }
+
+@custom-variant dark (&:where(.dark, .dark *));
