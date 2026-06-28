@@ -15,7 +15,9 @@
 
 ## Preview
 
-![Desktop Preview](preview.png)
+![Dark Theme Preview](dark-theme.png)
+
+![Light Theme Preview](light-theme.png)
 
 This is the desktop preview of the application
 
@@ -40,6 +42,10 @@ try {
 ```
 
 helps in case API call fails. It is an effective way to handle this situation.
+
+Also learned about light/dark theme functionality using React states and saving them using `localStorage`.
+
+It was a fun challenge that taught me a lot of new things!
 
 ## Links
 
