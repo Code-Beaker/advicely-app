@@ -15,11 +15,7 @@
 
 ## Preview
 
-![Dark Theme Preview](dark-theme.png)
-
-![Light Theme Preview](light-theme.png)
-
-This is the desktop preview of the application
+![Advicely](Advicely.jpg)
 
 ## Process
 
